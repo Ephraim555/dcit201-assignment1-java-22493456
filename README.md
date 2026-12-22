@@ -2,7 +2,7 @@
 
 **Name:** Ephraim Sowah-Ablorh
 **Student ID:** 22493456
-**Repository:** https://github.com/Ephraim555/Dcit201-assignment1-java-22493456
+**Repository:** https://github.com/Ephraim555/dcit201-assignment1-java-22493456
 
 ---
 
