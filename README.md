@@ -262,5 +262,11 @@ NotificationTest.java:4: error: Notification is abstract; cannot be instantiated
 
 `Notification` is an abstract class because it holds data and code that every channel shares: the `recipient` and `message` fields, the constructor and `send()`. `Schedulable` is an interface because it only adds an optional ability, `schedule()`, that some channels have (SMS and Email) and others do not (Push). A class can extend only one class but implement many interfaces, so `SmsNotification` can be a `Notification` and also be `Schedulable`.
 
+---
+
+# AI Statement
+
+I used Claude (an AI assistant) to explain the assignment instructions and Java concepts, and to point out bugs in my code, which I then fixed myself. I also used it to review and improve the wording of my README answers.
+
 
 
