@@ -1,7 +1,7 @@
 // Name: Ephraim Sowah-Ablorh SID: 22493456 QUESTION 2
 public class Vehicle {
     private final String registrationNumber;
-    private int capacity;
+    private final int capacity;
     protected double baseFare;
     public static final double RATE_PER_KM = 1.50;
     
